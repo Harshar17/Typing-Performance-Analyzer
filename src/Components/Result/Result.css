@@ -1,0 +1,57 @@
+.overlay {
+    position: fixed;
+    inset: 0;
+
+    background: rgba(0, 0, 0, 0.35);
+
+    backdrop-filter: blur(.8vw);
+
+    z-index: 999;
+}
+
+.result {
+    box-shadow: 0 1vw 1vw rgb(0, 0, 0);
+    background-color: rgb(156, 188, 216);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap:2vw;
+    padding: 1vw 0vw;
+    position: fixed;
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    width: 35vw;
+
+    background: white;
+
+    border-radius: 2vw;
+
+    z-index: 1000;
+
+    button {
+        background-color: brown;
+        color: aliceblue;
+        font-size: 1.7vw;
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        border: none;
+        height: 3vw;
+        border-radius: .5vw;
+        width: 10vw;
+    }
+
+    h1{
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        font-size: 3vw;
+    }
+
+    h2{
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        font-size: 2vw;
+
+    }
+}

@@ -1,0 +1,35 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+
+.navbar{
+    padding: 1vw;
+    height:2vw;
+    align-items: center;
+    border-radius: 1vw;
+    display: flex;
+    justify-content: space-around;
+    background-color: rgb(44, 44, 44);
+    color: aliceblue;
+    width: 95%;
+    gap:10vw;
+    font-family:cursive;
+
+    #center{
+        font-size: 2vw;
+        margin-left:8vw;
+    }
+
+    .timer-box{
+        font-size:1vw;
+        background-color: rgb(146, 27, 27);
+        padding:.7vw;
+        color: aliceblue;
+        border-radius: .5vw;
+        width:9vw;
+        text-align: center;
+        
+    }
+
+}

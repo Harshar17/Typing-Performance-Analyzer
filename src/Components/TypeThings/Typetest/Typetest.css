@@ -1,0 +1,129 @@
+* {
+    margin: 0%;
+    padding: 0%;
+}
+
+
+.text-container {
+    background: #535353;
+    display: flex;
+    flex-direction: column;
+    gap: 2vw;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+
+
+    .navbar {
+        position: fixed;
+        top: 1vw;
+    }
+
+
+    .totype {
+        box-shadow: 0 1vw 2vw rgba(0, 0, 0, 0.7);
+        background: rgb(52, 51, 51);
+        border-radius: 2vw;
+        color: #A5D6A7;
+        width: 90vw;
+        padding: 1vw;
+        display: flex;
+        flex-direction: column;
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        align-items: center;
+        justify-content: center;
+        gap: 2vw;
+        line-height: 1.5;
+
+        #type {
+            color: rgb(255, 255, 255);
+            padding: .5vw;
+            font-size: 1.4vw;
+            border-radius: .5vw;
+        }
+    }
+
+    .typing {
+
+        #typeplace {
+            height: 1.5vw;
+            width: 80vw;
+            padding: 1.5vw;
+            font-size: 1.5vw;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+            border-radius: 1vw;
+            border: none;
+            resize: none;
+            overflow-y: hidden;
+            transition: .2s ease;
+        }
+
+        #typeplace:active {
+            outline: none;
+            border: 2px solid #4CAF50;
+            box-shadow: 0 0 15px rgba(76, 175, 80, .4);
+
+        }
+
+    }
+
+    .typed {
+        width: 90vw;
+        border-radius: 2vw;
+        box-shadow: 0 1vw 2vw rgba(0, 0, 0, 0.7);
+        background: rgb(52, 51, 51);
+        border-radius: 2vw;
+        color: white;
+        padding: 1vw;
+        display: flex;
+        flex-direction: column;
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        align-items: center;
+        justify-content: center;
+        gap: 2vw;
+
+        position: relative;
+        top: 3vw;
+
+        #typed {
+            color: rgb(255, 255, 255);
+            padding: .5vw;
+            font-size: 1.4vw;
+            border-radius: .5vw;
+
+        }
+
+        #text-typed {
+            width: 100%;
+            word-break: break-all;
+        }
+    }
+
+    .submit-btn {
+        /* background-color: aquamarine; */
+        position: relative;
+        top: 5vw;
+
+        button {
+            transition: all 0.2s ease;
+            background-color: brown;
+            color: aliceblue;
+            font-size: 1.7vw;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            border: none;
+            height: 3vw;
+            border-radius: .5vw;
+            width: 10vw;
+        }
+    }
+
+
+
+    .submit-btn button:hover {
+        background-color: rgb(146, 27, 27);
+        transform: scale(1.04);
+        cursor: pointer;
+    }
+
+
+}
